@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es-419">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¡Gracias por tu compra! — Sabiduría Gatuna</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F8F5FF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F8F5FF;--bg-2:#EDE4FA;--lilac:#D8BFF5;--lav:#A78BDA;--btn:#9064C6;--ink:#38264F;--white:#fff;
+  --primary-ink:#7B52B5;--muted:#685A7E;--border:#E6DBF6;--night:#2A1C3D;
+  --font-display:"DM Serif Display",Georgia,serif;--font-sans:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.22,.8,.26,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;color:var(--ink);font-family:var(--font-sans);line-height:1.6;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(50rem 34rem at 90% 0%,rgba(216,191,245,.6),transparent 60%),radial-gradient(40rem 30rem at 0% 100%,rgba(237,228,250,.95),transparent 60%),linear-gradient(180deg,#fff,var(--bg))}
+img{display:block;max-width:100%;height:auto}
+.ic{width:1.25rem;height:1.25rem;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+.wrap{width:100%;max-width:64rem;margin-inline:auto;padding:2rem 1.25rem 4rem}
+.brand{display:flex;align-items:center;justify-content:center;gap:.55rem;font-weight:800;color:var(--primary-ink)}
+.brand span{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase}
+
+.card{position:relative;margin-top:2rem;display:grid;overflow:hidden;border:1px solid var(--border);border-radius:1rem;background:var(--white);
+  box-shadow:0 8px 0 var(--lilac),0 40px 80px -40px rgba(56,30,96,.45);animation:rise .9s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.media{position:relative;background:var(--bg-2)}
+.media img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+.body{padding:2.25rem 1.5rem 2.5rem;text-align:center}
+
+.check{margin:0 auto;display:flex;align-items:center;justify-content:center;width:4.5rem;height:4.5rem;border-radius:.9rem;
+  background:linear-gradient(180deg,#9C72D3,var(--btn));color:#fff;box-shadow:0 6px 0 #6A3FA3,0 14px 22px -6px rgba(90,50,150,.45);animation:pop .7s .3s var(--ease) both}
+.check .ic{width:2.2rem;height:2.2rem;stroke-width:3}
+.check path{stroke-dasharray:30;stroke-dashoffset:30;animation:draw .6s .7s ease forwards}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+.eyebrow{margin-top:1.75rem;display:inline-flex;align-items:center;gap:.75rem;font-size:.75rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--primary-ink)}
+.eyebrow::before,.eyebrow::after{content:"";width:1.5rem;height:1px;background:currentColor;opacity:.55}
+h1{margin-top:.75rem;font-family:var(--font-display);font-weight:400;font-size:2.6rem;line-height:1.08;letter-spacing:-.01em}
+h1 em{font-style:italic;background:linear-gradient(120deg,var(--btn),var(--lav));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{margin:1.1rem auto 0;max-width:30rem;font-size:1.1rem;color:var(--muted)}
+
+.mail{margin:2rem auto 0;max-width:30rem;display:flex;align-items:center;gap:1rem;text-align:left;padding:1.1rem 1.25rem;border-radius:.75rem;
+  background:linear-gradient(135deg,var(--bg),var(--bg-2));border:1px solid var(--border);box-shadow:0 4px 0 var(--border)}
+.mail-ic{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:3rem;height:3rem;border-radius:.6rem;background:#fff;color:var(--btn);box-shadow:0 3px 0 var(--lilac)}
+.mail p{font-size:1rem;line-height:1.45}
+.mail strong{display:block;font-family:var(--font-display);font-weight:400;font-size:1.45rem;color:var(--ink)}
+
+.steps{margin:2.25rem auto 0;max-width:30rem;display:grid;gap:.75rem;text-align:left}
+.step{display:flex;align-items:center;gap:.9rem;padding:.85rem 1rem;border:1px solid var(--border);border-radius:.6rem;background:#fff;box-shadow:0 3px 0 var(--border)}
+.dot{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:2rem;height:2rem;border-radius:.45rem;font-size:.85rem;font-weight:900}
+.done .dot{background:linear-gradient(135deg,var(--lilac),var(--btn));color:#fff;box-shadow:0 3px 0 #6A3FA3}
+.now .dot{background:var(--bg-2);color:var(--btn)}
+.now .dot .ic{animation:spin 2.4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.next .dot{background:var(--bg);color:var(--lav);border:1px dashed var(--lilac)}
+.step b{font-weight:800}
+.step small{display:block;color:var(--muted);font-size:.85rem}
+
+.tip{margin:1.75rem auto 0;max-width:30rem;font-size:.9rem;color:var(--muted)}
+.tip b{color:var(--ink)}
+.sign{margin-top:2rem;font-family:var(--font-display);font-style:italic;font-size:1.25rem;color:var(--primary-ink)}
+
+footer{padding:0 1.25rem 2.5rem;text-align:center;font-size:.85rem;color:var(--muted)}
+
+@media (min-width:768px){
+  .wrap{padding:3rem 2.5rem 5rem}
+  .card{grid-template-columns:.9fr 1.1fr;align-items:stretch}
+  .body{padding:3rem 3rem 3.25rem}
+  h1{font-size:3.2rem}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.check path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+
+<main class="wrap">
+  <div class="brand">
+    <svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/></svg>
+    <span>Studio Sabiduría Gatuna</span>
+  </div>
+
+  <section class="card">
+    <div class="media">
+      <img src="../assets/img/caja-1200.webp" srcset="../assets/img/caja-640.webp 640w, ../assets/img/caja-1200.webp 1200w" sizes="(min-width: 768px) 45vw, 92vw" width="1200" height="1200" fetchpriority="high" alt="Caja de Sabiduría Gatuna">
+    </div>
+
+    <div class="body">
+      <div class="check" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
+
+      <p class="eyebrow">Compra confirmada</p>
+      <h1>¡Gracias por tu compra, <em>nos hace muy felices!</em></h1>
+      <p class="lead">Nos alegra mucho que hayas elegido Sabiduría Gatuna. Ya estamos preparando todo con mucho cariño para ti.</p>
+
+      <div class="mail">
+        <div class="mail-ic"><svg class="ic" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+        <p>Tu compra llegará a tu correo electrónico en<strong>hasta 2 horas</strong></p>
+      </div>
+
+      <div class="steps">
+        <div class="step done"><span class="dot"><svg class="ic" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Compra confirmada</b><small>Recibimos tu pedido.</small></div></div>
+        <div class="step now"><span class="dot"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-6.22-8.56"/></svg></span><div><b>Preparando todo para ti</b><small>Estamos alistando tus archivos.</small></div></div>
+        <div class="step next"><span class="dot">3</span><div><b>Llega a tu correo</b><small>En hasta 2 horas.</small></div></div>
+      </div>
+
+      <p class="tip">Si no lo ves en tu bandeja de entrada, revisa también las carpetas de <b>spam</b> o <b>promociones</b>.</p>
+      <p class="sign">Con cariño, el gato y todo el equipo.</p>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Studio Sabiduría Gatuna. Todos los derechos reservados.</footer>
+
+</body>
+</html>
